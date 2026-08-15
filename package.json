@@ -1,0 +1,17 @@
+{
+  "name": "hao",
+  "devDependencies": {
+    "gulp": "^4.0.2",
+    "gulp-terser": "^2.1.0",
+    "readable-stream": "^4.4.2",
+    "workbox-build": "^7.0.0"
+  },
+  "description": "hao.auriel.top",
+  "version": "1.0.0",
+  "author": "auriel",
+  "license": "GPL-3.0",
+  "dependencies": {
+    "gulp-cli": "^3.1.0",
+    "yarn": "^1.22.22"
+  }
+}
